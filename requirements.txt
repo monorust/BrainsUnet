@@ -1,0 +1,8 @@
+tensorflow
+numpy
+nibabel
+split-folders
+scikit-learn
+matplotlib
+segmentation-models-3D
+keras
